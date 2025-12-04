@@ -1,0 +1,4 @@
+.venv/
+models/pose/coco/pose_iter_440000.caffemodel
+*.so
+*.dylib
