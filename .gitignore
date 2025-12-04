@@ -6,3 +6,7 @@ models/pose/coco/pose_iter_440000.caffemodel
 models/pose/coco/pose_iter_440000.caffemodel
 *.dylib
 *.so
+.venv/
+*.dylib
+*.so
+models/pose/coco/pose_iter_440000.caffemodel
